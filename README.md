@@ -1,6 +1,6 @@
 # ibik-57 CRUD - Sistem Informasi CRUD Mahasiswa
 
-![](assets/img/screenshot.png)
+![](assets/img/Screenshot.png)
 
 Aplikasi IBIK-57 CRUD merupakan sistem yang dirancang untuk keperluan kuliah Pemrograman Internet menggunakan bahasa pemrograman PHP. Dengan sintaks yang sederhana harapannya mahasiswa mampu memahami bagaimana implementasi CRUD dengan Object Oriented Programming (OOP).
 
